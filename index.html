@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemeos Tattoo | Tatuagens e Piercings em Barueri</title>
+    <meta name="description" content="Estúdio de tatuagem e piercing em Barueri. Arte na pele com qualidade profissional e atendimento personalizado.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #0a0a0a;
+            --color-bg-secondary: #141414;
+            --color-bg-card: #1a1a1a;
+            --color-gold: #d4af37;
+            --color-gold-light: #f0d671;
+            --color-gold-dark: #b8941f;
+            --color-white: #ffffff;
+            --color-gray-light: #e0e0e0;
+            --color-gray: #999999;
+            --color-gray-dark: #666666;
+            
+            --font-display: 'Cinzel', serif;
+            --font-heading: 'Bebas Neue', sans-serif;
+            --font-body: 'Montserrat', sans-serif;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-bg);
+            color: var(--color-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            animation: slideDown 0.6s ease;
+        }
+        
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-gold);
+            letter-spacing: 2px;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        
+        .logo-link {
+            display: block;
+            line-height: 0;
+        }
+        
+        .logo-img {
+            height: 50px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-img:hover {
+            transform: scale(1.05);
+        }
+        
+        .header-cta {
+            background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+            color: var(--color-bg);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .header-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            z-index: 1;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 50%);
+            z-index: 2;
+        }
+        
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(90deg, rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+                linear-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: 0.3;
+            z-index: 3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            padding: 0 2rem;
+            animation: fadeInUp 1s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-logo {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--color-gold);
+            margin-bottom: 1rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            animation: fadeInUp 1s ease 0.2s backwards;
+        }
+        
+        .hero-logo-img {
+            max-width: 180px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease 0.2s backwards;
+            filter: drop-shadow(0 10px 30px rgba(212, 175, 55, 0.3));
+        }
+        
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            animation: fadeInUp 1s ease 0.4s backwards;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--color-gray-light);
+            margin-bottom: 3rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            animation: fadeInUp 1s ease 0.6s backwards;
+        }
+        
+        .hero-cta {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+            color: var(--color-bg);
+            padding: 1.2rem 3rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease 0.8s backwards;
+            border: 2px solid var(--color-gold);
+        }
+        
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .hero-accent {
+            position: absolute;
+            width: 2px;
+            height: 80px;
+            background: linear-gradient(to bottom, transparent, var(--color-gold), transparent);
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 0.3;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+        
+        /* Section Base */
+        section {
+            padding: var(--spacing-xl) 0;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            text-align: center;
+            margin-bottom: var(--spacing-md);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--color-gray);
+            margin-bottom: var(--spacing-lg);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* About Section */
+        .about {
+            background: var(--color-bg-secondary);
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--color-gray-light);
+            margin-bottom: 2rem;
+        }
+        
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .about-feature {
+            padding: 1.5rem;
+            background: var(--color-bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .about-feature:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-gold);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.15);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-text {
+            font-weight: 600;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.95rem;
+        }
+        
+        /* Services Section */
+        .services {
+            background: var(--color-bg);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .service-card {
+            background: var(--color-bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.05), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .service-card:hover::before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--color-gold);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.2);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-gold);
+        }
+        
+        .service-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .service-description {
+            color: var(--color-gray);
+            line-height: 1.6;
+        }
+        
+        /* Gallery Section */
+        .gallery {
+            background: var(--color-bg-secondary);
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            padding-top: 100%;
+            background: var(--color-bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.02);
+            border-color: var(--color-gold);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+        }
+        
+        .gallery-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--color-bg-card), var(--color-bg-secondary));
+            color: var(--color-gray-dark);
+            font-size: 3rem;
+        }
+        
+        .gallery-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-note {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--color-gray);
+            font-style: italic;
+        }
+        
+        /* Differentials Section */
+        .differentials {
+            background: var(--color-bg);
+        }
+        
+        .differentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .differential-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            padding: 2rem;
+            background: var(--color-bg-card);
+            border-left: 3px solid var(--color-gold);
+            transition: all 0.3s ease;
+        }
+        
+        .differential-item:hover {
+            transform: translateX(8px);
+            box-shadow: -5px 0 20px rgba(212, 175, 55, 0.15);
+        }
+        
+        .differential-icon {
+            font-size: 2.5rem;
+            color: var(--color-gold);
+            flex-shrink: 0;
+        }
+        
+        .differential-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .differential-content p {
+            color: var(--color-gray);
+            line-height: 1.6;
+        }
+        
+        /* Social Proof Section */
+        .social-proof {
+            background: var(--color-bg-secondary);
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            text-align: center;
+        }
+        
+        .instagram-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            background: var(--color-bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 8px;
+        }
+        
+        .instagram-icon {
+            font-size: 4rem;
+            color: var(--color-gold);
+            margin-bottom: 1.5rem;
+        }
+        
+        .instagram-handle {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+            color: var(--color-gold);
+        }
+        
+        .instagram-followers {
+            font-size: 1.2rem;
+            color: var(--color-gray);
+            margin-bottom: 2rem;
+        }
+        
+        .instagram-cta {
+            display: inline-block;
+            background: transparent;
+            color: var(--color-gold);
+            border: 2px solid var(--color-gold);
+            padding: 1rem 2.5rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        .instagram-cta:hover {
+            background: var(--color-gold);
+            color: var(--color-bg);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 30% 40%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 60%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .cta-title {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            margin-bottom: 2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        
+        .cta-subtitle {
+            font-size: 1.3rem;
+            color: var(--color-gray-light);
+            margin-bottom: 3rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+            color: var(--color-bg);
+            padding: 1.3rem 3rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--color-gold);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .cta-button-icon {
+            font-size: 1.5rem;
+        }
+        
+        /* Contact/Footer Section */
+        .footer {
+            background: var(--color-bg-secondary);
+            padding: 4rem 0 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-section h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+            color: var(--color-gold);
+            text-transform: uppercase;
+        }
+        
+        .footer-logo {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--color-gold);
+            margin-bottom: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        
+        .footer-logo-img {
+            max-width: 140px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-description {
+            color: var(--color-gray);
+            line-height: 1.6;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            color: var(--color-gray-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            color: var(--color-gold);
+            transform: translateX(5px);
+        }
+        
+        .contact-icon {
+            font-size: 1.3rem;
+            color: var(--color-gold);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            flex-direction: column;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--color-gray-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            color: var(--color-gold);
+            transform: translateX(5px);
+        }
+        
+        .social-icon {
+            font-size: 1.5rem;
+            color: var(--color-gold);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            color: var(--color-gray-dark);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo-img {
+                height: 45px;
+            }
+            
+            .hero-logo-img {
+                max-width: 140px;
+            }
+            
+            .footer-logo-img {
+                max-width: 120px;
+            }
+            
+            .hero-logo {
+                font-size: 2.5rem;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .cta-title {
+                font-size: 2.5rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .differentials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo-link">
+                <img src="logotattoo.png" alt="Gemeos Tattoo" class="logo-img">
+            </a>
+            <a href="#contact" class="header-cta">Agendar</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <img src="logotattoo.png" alt="Gemeos Tattoo" class="hero-logo-img">
+            <h1 class="hero-title">Tatuagens e Piercings com Estilo e Precisão</h1>
+            <p class="hero-subtitle">Arte na pele com qualidade profissional em Barueri</p>
+            <a href="#contact" class="hero-cta">Agendar pelo WhatsApp</a>
+        </div>
+        <div class="hero-accent"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    O Gemeos Tattoo é um estúdio privado em Barueri, especializado em tatuagens personalizadas e piercings. 
+                    Trabalhamos com profissionais experientes que transformam suas ideias em arte permanente, sempre priorizando 
+                    qualidade, higiene e atendimento personalizado.
+                </p>
+                <p class="about-text">
+                    Cada cliente recebe atenção exclusiva em nosso ambiente esterilizado, garantindo uma experiência segura 
+                    e confortável do início ao fim.
+                </p>
+                
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="feature-icon">🏠</div>
+                        <div class="feature-text">Estúdio Privado</div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">✨</div>
+                        <div class="feature-text">Atendimento Personalizado</div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">🎨</div>
+                        <div class="feature-text">Profissionais Experientes</div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">💎</div>
+                        <div class="feature-text">Qualidade e Higiene</div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">🔒</div>
+                        <div class="feature-text">Ambiente Seguro</div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">⏰</div>
+                        <div class="feature-text">Horário Flexível</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Serviços</h2>
+            <p class="section-subtitle">Transformamos sua visão em realidade com técnica e criatividade</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🖋️</div>
+                    <h3 class="service-title">Tatuagens Personalizadas</h3>
+                    <p class="service-description">
+                        Criação exclusiva de tatuagens únicas que refletem sua personalidade e história. 
+                        Do conceito à execução com máxima precisão.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3 class="service-title">Cobertura de Tatuagem</h3>
+                    <p class="service-description">
+                        Transformação de tatuagens antigas em novas obras de arte. 
+                        Técnicas especializadas para cobrir e renovar.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3 class="service-title">Piercings</h3>
+                    <p class="service-description">
+                        Colocação profissional de piercings com materiais de alta qualidade 
+                        e máxima esterilização.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title">Manutenção e Troca</h3>
+                    <p class="service-description">
+                        Serviço completo de manutenção e troca de piercings com 
+                        orientação profissional para cuidados.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎭</div>
+                    <h3 class="service-title">Tatuagem Artística</h3>
+                    <p class="service-description">
+                        Estilos variados: realismo, tradicional, oriental, aquarela, 
+                        blackwork e muito mais.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3 class="service-title">Consultoria</h3>
+                    <p class="service-description">
+                        Orientação completa sobre design, tamanho, localização 
+                        e cuidados com sua tatuagem ou piercing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <p class="section-subtitle">Conheça alguns dos nossos trabalhos</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="1774834706495_image.png" alt="Tatuagem Floral no Braço" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="1774834768991_image.png" alt="Tatuagem Religiosa no Ombro" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="1774834799373_image.png" alt="Tatuagem no Peito" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="1774834976760_image.png" alt="Piercing no Nariz" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="1774835009746_image.png" alt="Piercing na Orelha" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="1774835040878_image.png" alt="Piercing na Língua" class="gallery-img">
+                </div>
+            </div>
+            
+            <p class="gallery-note">
+                Confira mais trabalhos no nosso Instagram @gemeos.tattoo
+            </p>
+        </div>
+    </section>
+
+    <!-- Differentials Section -->
+    <section class="differentials" id="differentials">
+        <div class="container">
+            <h2 class="section-title">Nossos Diferenciais</h2>
+            <p class="section-subtitle">O que nos torna únicos</p>
+            
+            <div class="differentials-grid">
+                <div class="differential-item">
+                    <div class="differential-icon">🧼</div>
+                    <div class="differential-content">
+                        <h3>Ambiente Esterilizado</h3>
+                        <p>Seguimos rigorosos protocolos de higiene e esterilização para garantir sua segurança.</p>
+                    </div>
+                </div>
+                
+                <div class="differential-item">
+                    <div class="differential-icon">⭐</div>
+                    <div class="differential-content">
+                        <h3>Materiais de Alta Qualidade</h3>
+                        <p>Utilizamos apenas equipamentos e materiais premium, descartáveis e certificados.</p>
+                    </div>
+                </div>
+                
+                <div class="differential-item">
+                    <div class="differential-icon">👨‍🎨</div>
+                    <div class="differential-content">
+                        <h3>Atendimento Profissional</h3>
+                        <p>Equipe experiente com anos de prática em tatuagem e piercing.</p>
+                    </div>
+                </div>
+                
+                <div class="differential-item">
+                    <div class="differential-icon">📍</div>
+                    <div class="differential-content">
+                        <h3>Localização em Barueri</h3>
+                        <p>Estúdio privado no Parque Viana, fácil acesso e estacionamento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof" id="social">
+        <div class="container">
+            <h2 class="section-title">Nos Acompanhe</h2>
+            <p class="section-subtitle">Fique por dentro dos nossos trabalhos mais recentes</p>
+            
+            <div class="instagram-container">
+                <div class="instagram-icon">📷</div>
+                <div class="instagram-handle">@gemeos.tattoo</div>
+                <div class="instagram-followers">2k+ seguidores</div>
+                <a href="https://instagram.com/gemeos.tattoo" target="_blank" class="instagram-cta">
+                    Seguir no Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Agende Sua Sessão Agora</h2>
+                <p class="cta-subtitle">
+                    Entre em contato pelo WhatsApp e transforme sua ideia em arte
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="https://wa.me/5511997194404?text=Olá!%20Gostaria%20de%20agendar%20uma%20sessão%20de%20tatuagem" 
+                       target="_blank" 
+                       class="cta-button">
+                        <span class="cta-button-icon">💬</span>
+                        WhatsApp Paulo
+                    </a>
+                    
+                    <a href="https://wa.me/5511972192251?text=Olá!%20Gostaria%20de%20agendar%20uma%20sessão" 
+                       target="_blank" 
+                       class="cta-button">
+                        <span class="cta-button-icon">💬</span>
+                        WhatsApp Sergio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="logotattoo.png" alt="Gemeos Tattoo" class="footer-logo-img">
+                    <p class="footer-description">
+                        Estúdio privado de tatuagem e piercing em Barueri. 
+                        Arte, qualidade e segurança em cada trabalho.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <a href="tel:+5511997194404" class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>Paulo: (11) 99719-4404</span>
+                    </a>
+                    <a href="tel:+5511972192251" class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>Sergio: (11) 97219-2251</span>
+                    </a>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Barueri - Parque Viana</span>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/gemeos.tattoo" target="_blank" class="social-link">
+                            <span class="social-icon">📷</span>
+                            <span>@gemeos.tattoo</span>
+                        </a>
+                        <a href="https://instagram.com/paulo.tatto_" target="_blank" class="social-link">
+                            <span class="social-icon">📷</span>
+                            <span>@paulo.tatto_</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gemeos Tattoo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
